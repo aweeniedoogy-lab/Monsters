@@ -1,0 +1,36 @@
+MONSTERS — PUBLISH AS A PLAYABLE WEBSITE
+=========================================
+
+This folder is already the website: index.html is the game page, and
+monsters-mods.js adds the MONSTERS mod-manager interface.
+
+PUBLISH IT WITH GITHUB PAGES
+----------------------------
+
+1. Sign in to GitHub and create a NEW repository named: monsters-game
+2. Set it to PUBLIC if you use GitHub Free and want GitHub Pages.
+3. Upload the CONTENTS of this folder to the repository root. index.html
+   must be at the top level, not inside another folder. Include .github too.
+4. Open repository Settings → Pages.
+5. Set Source to GitHub Actions.
+6. Open Actions and run "Deploy MONSTERS website" if it did not start
+   automatically after your upload/push.
+7. When the workflow succeeds, GitHub displays your live website URL.
+   It will look like https://YOUR-USERNAME.github.io/monsters-game/
+
+PLAYING
+-------
+Open the published URL in a desktop browser. The Geometry Dash WebAssembly
+payload and game assets load from the upstream webport host, so internet is
+required. The MONSTERS mod manager is included in this website package.
+
+LIMITATIONS
+-----------
+- The upstream Geometry Dash WASM/game data payload is not bundled here.
+- The included mod manager handles local mod profiles/configuration and its
+  browser FPS display. It does not run native Geode/Eclipse gameplay hacks.
+- Actual Eclipse is a Geode mod for a compatible installed Geometry Dash
+  build, not a plugin for this browser port.
+- The uploaded source archive did not include a LICENSE file. Check the
+  upstream project's current license/permission terms before publishing or
+  redistributing: https://github.com/Ale7208/Geometry-Dash-webport
